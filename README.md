@@ -169,9 +169,8 @@ flowchart LR
 ## 📊 GitHub Stats
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ajaikumar18&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajaikumar18&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ajaikumar18&theme=tokyonight" alt="GitHub stats" height="170" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ajaikumar18&theme=tokyonight" alt="Top languages" height="170" />
 
 <img src="https://streak-stats.demolab.com?user=ajaikumar18&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
