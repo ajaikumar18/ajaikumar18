@@ -13,8 +13,8 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![LeetCode](https://img.shields.io/badge/LeetCode-308%2B%20solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](YOUR_LEETCODE_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ajaikumar-r-247008330/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-308%2B%20solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Ajaikumar141/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajaikumar2108@gmail.com)
 ![Profile Views](https://komarev.com/ghpvc/?username=ajaikumar18&style=for-the-badge&color=2c5364&label=PROFILE+VIEWS)
 
@@ -105,8 +105,7 @@ Fuses IMD ground observations with ISRO INSAT-3DR satellite data to produce 7-da
 ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
-    </td>
-    <td width="50%" valign="top">
+    
 
 ### 🏷️ [Compliance Scanner (labelGuard AI)](https://github.com/ajaikumar18/Compliance_Scanner)
 **Multi-service compliance platform** · *Smart India Hackathon*
@@ -123,7 +122,6 @@ Scans product data and flags compliance violations using a configurable rules en
 ![Web Scraping](https://img.shields.io/badge/-Web_Scraping-555555?style=flat-square)
 ![Mobile](https://img.shields.io/badge/-Mobile-3DDC84?style=flat-square&logo=android&logoColor=white)
 
-    </td>
   </tr>
 </table>
 
@@ -185,7 +183,7 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" width="70%"/>
+<img src="https://leetcard.jacoblin.cool/Ajaikumar141?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" width="70%"/>
 
 </div>
 
@@ -197,7 +195,7 @@ I'm actively looking for **software engineering / backend internship** opportuni
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ajaikumar-r-247008330/)
 [![Email](https://img.shields.io/badge/-rajaikumar2108@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajaikumar2108@gmail.com)
 
 <br/>
